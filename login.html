@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk untuk Membaca Pesan Rindu</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <h2>💌 Masukkan Nama Anda</h2>
+        <p>Hanya Sepupu Esaa yang boleh masuk untuk membaca pesan ini!</p>
+        
+        <input type="text" id="usernameInput" placeholder="Contoh: Esaa Tampan" required>
+        
+        <button onclick="loginCheck()">Baca Pesan Rahasia</button>
+        
+        <p id="errorMessage" style="color: red; margin-top: 15px; display: none;">Nama tidak sesuai. Coba lagi!</p>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

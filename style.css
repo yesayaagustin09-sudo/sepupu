@@ -1,0 +1,218 @@
+/* Import font dari Google Fonts */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+    position: relative;
+    /* Background Image untuk index.html */
+    background-image: url('a.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #f7f7f7; 
+}
+
+/* --- ANIMASI BUNGA (Flower Petals) --- */
+.flower-petal {
+    position: absolute;
+    background-color: #ffdae9; 
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: fall ease-in-out infinite;
+    z-index: -1;
+}
+
+.petal-1 { width: 30px; height: 30px; left: 10%; animation-duration: 15s; animation-delay: 0s; }
+.petal-2 { width: 40px; height: 40px; left: 30%; animation-duration: 18s; animation-delay: 3s; }
+.petal-3 { width: 25px; height: 25px; left: 50%; animation-duration: 14s; animation-delay: 6s; }
+.petal-4 { width: 35px; height: 35px; left: 70%; animation-duration: 16s; animation-delay: 9s; }
+.petal-5 { width: 45px; height: 45px; left: 85%; animation-duration: 20s; animation-delay: 12s; }
+.petal-6 { width: 30px; height: 30px; left: 20%; animation-duration: 17s; animation-delay: 1s; }
+
+@keyframes fall {
+    0% { transform: translateY(-100px) rotate(0deg); opacity: 0; }
+    20% { opacity: 0.8; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+/* ------------------------------------- */
+
+/* TRANSPARANSI 70% PADA HEADER */
+header {
+    background-color: rgba(106, 27, 154, 0.7); /* Ungu tua dengan transparansi 70% */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    /* BACKGROUND TRANSPARAN 85% (Seperti sebelumnya) */
+    background-color: rgba(255, 255, 255, 0.7); 
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 1;
+}
+
+/* TRANSPARANSI 70% PADA SECTION */
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: rgba(255, 249, 196, 0.55); /* Kuning muda dengan transparansi 70% */
+    border-left: 5px solid #ffab00;
+}
+
+h2 {
+    color: #6a1b9a;
+    border-bottom: 2px solid #ffab00;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* --- ANIMASI MENGETIK (Pesan Box) --- */
+.pesan-box {
+    background-color: rgba(255, 255, 255, 0.55); /* TETAP PUTIH SOLID untuk kontras yang baik */
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px dashed #6a1b9a;
+    font-size: 1.1em;
+    min-height: 250px; 
+    white-space: pre-wrap; 
+}
+
+/* Cursor di dalam pesan box */
+.cursor-pesan {
+    font-weight: bold;
+    color: #ffab00;
+    animation: blink-caret .75s step-end infinite;
+    display: inline-block;
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: orange; }
+}
+/* -------------------------------------- */
+
+
+/* TRANSPARANSI 70% PADA COUNTDOWN TEXT */
+#countdown-text {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #d84315;
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+    border: 3px solid #d84315;
+    border-radius: 5px;
+    background-color: rgba(255, 204, 188, 0.7); /* Merah muda dengan transparansi 70% */
+}
+
+/* --- STYLING KENANGAN TEKS --- */
+#galeri-kenangan {
+    /* Sudah diatur di 'section' */
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #ffab00;
+}
+
+.kenangan-list { list-style: none; padding: 0; margin: 20px 0; }
+.kenangan-list li {
+    background-color:rgba(255, 255, 255, 0.55); /* TETAP PUTIH SOLID */
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-left: 3px solid #6a1b9a;
+    font-size: 1.05em;
+    transition: transform 0.2s;
+}
+.kenangan-list li:hover {
+    transform: translateX(5px);
+    background-color: #f0f0f0;
+}
+
+/* --- ANIMASI LOVE (Hati) --- */
+.love-container {
+    text-align: center;
+    margin-top: 30px;
+    position: relative;
+    height: 100px;
+}
+.love-heart {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #ff69b4; /* SOLID */
+    transform: rotate(-45deg);
+    animation: pulse 1.5s infinite alternate, floatUp 4s ease-out forwards;
+    opacity: 0;
+}
+.love-heart::before,
+.love-heart::after {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #ff69b4;
+    border-radius: 50%;
+}
+/* ------------------------------- */
+
+/* TRANSPARANSI 70% PADA FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(51, 51, 51, 0.7); /* Abu-abu tua dengan transparansi 70% */
+    color: white;
+    font-size: 0.9em;
+    margin-top: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* --- STYLING KHUSUS UNTUK HALAMAN LOGIN (login.html) --- */
+
+body.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('a.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #f7f7f7; 
+}
+
+/* Sembunyikan bunga di halaman login */
+.login-body .flower-petal {
+    display: none;
+}
+
+.login-container {
+    /* BACKGROUND TRANSPARAN 90% (Seperti sebelumnya) */
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    z-index: 10; 
+}
+
+/* ... (Sisa styling login tidak berubah) ... */
+.login-container h2 { color: #6a1b9a; margin-bottom: 20px; }
+.login-container input[type="text"] { width: 100%; padding: 12px; margin: 10px 0 20px 0; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; font-size: 1em; }
+.login-container button { background-color: #ffab00; color: white; padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1em; font-weight: 600; transition: background-color 0.3s; }
+.login-container button:hover { background-color: #e69500; }
